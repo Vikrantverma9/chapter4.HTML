@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table HTML</title>
+    <style>
+        /* General body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  padding: 30px;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Table styling */
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Table header */
+th {
+  background-color: #0077cc;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+/* Table rows */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra striping */
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #eef6ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Salary column right-aligned */
+td:last-child, th:last-child {
+  text-align: right;
+}
+
+    </style>
+</head>
+<body>
+    <h2>Tables in HTML</h2>
+
+    <Table>
+        <tr>
+        <th>Name </th>
+        <th>Role</th>
+        <th>Salary</th>
+        </tr>
+        <tbody>
+        <tr>
+            <td>Vik</td>
+            <td>Software Developer</td>
+            <td>$700000</td>
+        </tr>
+        <tr>
+            <td>Ani</td>
+            <td>Frontend Developer</td>
+            <td>$500000</td>
+        </tr>
+        <tr>
+            <td>Manu</td>
+            <td>Backend Developer</td>
+            <td>$400000</td>
+        </tr>
+         <tr>
+            <td>Thanks</td>
+            <td colspan="2">Hello</td>
+        </tr>
+        </tbody>
+    </Table>
+</body>
+</html>
